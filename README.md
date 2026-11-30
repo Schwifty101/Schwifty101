@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hey, I'm Soban Ahmad Malik.
+# Hey, I'm Soban.
 
 **AI systems engineer · full-stack builder · founder of [KodoAI](https://kodoai.xyz)**
 
