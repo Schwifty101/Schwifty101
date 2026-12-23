@@ -1,8 +1,12 @@
 ### Hey, I'm Soban.
 
-Founder and AI engineer. I like hard problems, short feedback loops and shipping things people actually use.
+Founder and AI engineer. I build systems that keep working after everyone else has logged off.
 
-Right now I'm building [Entropable](https://app.entropable.com/), where you design trading strategies visually, backtest them and see your risk before the market shows you. I also run [KodoAI](https://getkodoai.com), building AI agents and voice AI for teams still doing it all by hand.
+[Entropable](https://app.entropable.com/): markets look like noise. I'm building the thing that disagrees.
+
+[KodoAI](https://getkodoai.com): AI agents that quietly take over the work teams still do by hand.
+
+The rest isn't public yet.
 
 What I've built:
 
