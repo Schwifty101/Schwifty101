@@ -1,10 +1,10 @@
 ### Hey, I'm Soban.
 
-Founder and AI engineer. I build systems that keep working after everyone else has logged off.
+Founder and AI engineer.
 
-[Entropable](https://app.entropable.com/): markets look like noise. I'm building the thing that disagrees.
+[Entropable](https://app.entropable.com/): markets look like noise. I'm building the thing that disagrees, with Smart Money Concepts (SMC) and ICT price action indicators.
 
-[KodoAI](https://getkodoai.com): AI agents that quietly take over the work teams still do by hand.
+[KodoAI](https://getkodoai.com): AI Ops for the work teams still do by hand.
 
 The rest isn't public yet.
 
