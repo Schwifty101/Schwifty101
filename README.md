@@ -2,7 +2,7 @@
 
 Founder and AI engineer.
 
-[Entropable](https://app.entropable.com/): markets look like noise. I'm building the thing that disagrees, with Smart Money Concepts (SMC) and ICT price action indicators.
+[Entropable](https://app.entropable.com/): markets look like noise. I'm building the thing that disagrees. Using smart money concepts and ICT price action indicators.
 
 [KodoAI](https://getkodoai.com): AI Ops for the work teams still do by hand.
 
