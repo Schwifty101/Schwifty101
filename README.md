@@ -23,12 +23,3 @@ Code you can read: [Fathom rebuild](https://github.com/Schwifty101/fathomAI) · 
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Schwifty101/Schwifty101/snake/github-contribution-grid-snake-dark.svg">
   <img alt="A snake eating my contribution graph" src="https://raw.githubusercontent.com/Schwifty101/Schwifty101/snake/github-contribution-grid-snake.svg" width="100%">
 </picture>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Schwifty101&theme=github_dark">
-  <img alt="GitHub activity statistics" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Schwifty101&theme=default">
-</picture>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Schwifty101&theme=github_dark">
-  <img alt="Public repositories by language" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Schwifty101&theme=default">
-</picture>
