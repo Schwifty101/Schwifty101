@@ -10,7 +10,7 @@ The rest isn't public yet.
 
 What I've built:
 
-- **Legal operations platform:** client onboarding cut from about 2 hours to under 3 minutes, used by 10 to 15 staff
+- **Legal operations platform:** client onboarding cut from about days to 3 minutes.
 - **Maya:** a voice receptionist that answers calls, checks availability and books appointments
 - **AI assessment platform:** leading a team of four, with GPT-4 scoring and live code execution
 - **Investify:** an AI evaluation harness, tested on 112 corrupted explanations with zero false positives
